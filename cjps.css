@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(182, 168, 168, 0.5));
+    background-size: 100% 100%;
+    background-position: center;
+    color: #fffcfc;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 23px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.glass-nav {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1000px;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    border-radius: 30px;
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(7px); /* Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #000000;
+    transition: 0.7s;
+    text-shadow: 0px 0px 20px #fffdfd;
+}
+
+.full-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    text-align: center;
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+#home {
+    background: url(https://w.wallhaven.cc/full/jx/wallhaven-jxq2d5.jpg) no-repeat center center fixed;
+    background-size: 100% 100%;
+    color: #0e4703;
+    height: 100vh;
+    display: flex;
+    background-attachment: scroll !important;
+    background-size: cover !important;
+}
+
+#home h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 0px 0px 10px #747474;
+    margin-bottom: 20px;
+}
+
+#home p {
+    margin-top: 10px;
+    font-size: 1.4rem;
+    color: #ffffff;
+    text-shadow: 0px 0px 10px #000000;
+}
+
+#about {
+    background: url(https://w.wallhaven.cc/full/gp/wallhaven-gpxrd7.jpg) no-repeat center center fixed;
+    background-size: 100% 100%;
+    color: #ffffff;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-attachment: scroll !important;
+    background-size: cover !important;
+}
+
+#about-glass-card {
+    display: flex;            /* Sits text and image side-by-side */
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    max-width: 1000px;
+    width: 90%;
+    border-radius: 40px;
+
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(7px); /* Safari support */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.about-content-left, .about-content-right {
+    flex: 1; /* Gives both sides equal space */
+}
+
+.about-content-right img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#about h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    text-shadow: 0px 0px 10px #747474;
+    margin-bottom: 50px;
+}
+
+.about-list {
+    list-style: none; /* Removes default bullets for a cleaner look */
+    padding: 0;
+    margin-top: 10px;
+    line-height: 1.8; /* Increases spacing between lines for better readability */
+    text-align: left;
+}
+
+.about-list li {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    position: relative;
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.9); /* Slightly transparent white to match the theme */
+}
+
+/* Optional: Add a custom bullet point that matches your theme */
+.about-list li::before {
+    content: "•"; 
+    color: #cca352; /* Use a color that matches your background glow */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+#gallery {
+    background: url(https://w.wallhaven.cc/full/6d/wallhaven-6dgxyl.jpg) no-repeat center center fixed;
+    background-size: 100% 100%;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column; /* Stacks title above the grid */
+    justify-content: center;
+    align-items: center;
+    padding: 30px 40px;
+    height: auto; /* Change to auto if you have many images so it can scroll */ 
+    min-height: 100vh;
+    background-attachment: scroll !important;
+    background-size: cover !important;
+}
+
+#gallery h1 {
+    font-size: 40px;
+    color: #ffffff;
+    text-shadow: 0px 0px 10px #747474;
+    margin-bottom: 30px;
+    margin-top: 5px;
+}
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    width: 80%;
+    max-width: 1200px;
+    margin-top: 30px;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 15px;
+    transition: 0.3s ease;
+    text-align: center;
+    position:relative;
+}
+
+.main-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 5; /* Puts the "clickable" area over the image and text */
+}
+
+.glass-card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+    text-shadow: 0px 0px 10px #ffffff;
+    transition: 0.4s;
+}
+
+.glass-card img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+    object-fit: cover;
+    height: 200px;
+}
+
+.card-text {
+    margin-top: 15px;
+    font-size: 1rem;
+    color: rgb(255, 255, 255);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+#contact {
+    background: url(https://w.wallhaven.cc/full/ex/wallhaven-expk2w.jpg) no-repeat center center fixed;
+    background-size: 100% 100%;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    /* This ensures it doesn't hide under your glass navbar */
+    padding-top: 50px; 
+    min-height: 100vh;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#contact h1 {
+    font-size: 3rem; /* Adjust size to match your original look */
+    margin-bottom: 30px;
+    color: white;
+}
+
+#contact p {
+    font-size: 1.2rem;
+    margin-bottom: 60px;
+    color: rgba(255, 255, 255, 0.8); /* Slightly faded for that aesthetic look */
+}
+
+.contact-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.contact-links a {
+    padding: 12px 20px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+    display: inline-block;
+    
+    /* Re-applying your glass effect */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50px; /* Makes them pill-shaped like your nav bar */
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-links a:hover {
+    background: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    transition: 0.4s;
+    transform: scale(1.07);
+    box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.4);
+}
